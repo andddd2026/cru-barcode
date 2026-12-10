@@ -1,6 +1,6 @@
 // Fa funzionare Cru. Counter senza internet: salva i file nel telefono
 // e li usa subito; se c'è rete scarica in sottofondo l'eventuale versione nuova.
-const CACHE = "cru-barcode-b499f13520";
+const CACHE = "cru-barcode-93704f8e93";
 const FILES = ["./", "index.html", "app.enc.json", "manifest.webmanifest", "logo.svg",
   "apple-touch-icon.png", "icon-192.png", "icon-512.png"];
 
